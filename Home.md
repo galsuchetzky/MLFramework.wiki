@@ -5,11 +5,11 @@ Additional to the framework itself, I will leave here some good tutorials that h
 - [How to Avoid Overfitting in Deep Learning Neural Networks](https://machinelearningmastery.com/introduction-to-regularization-to-reduce-overfitting-and-improve-generalization-error/) by Jason Brownlee.
 
 ### seq2seq and attantion
-- https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html
+- [Sequence to Sequence (seq2seq) and Attention](https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html) by Lena Voita.
 - [Visualizing A Neural Machine Translation Model (Mechanics of Seq2seq Models With Attention)](https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/) by Jay Alammar.
 
 ### Teacher Forcing
-- https://towardsdatascience.com/what-is-teacher-forcing-3da6217fed1c
+- [What is Teacher Forcing?](https://towardsdatascience.com/what-is-teacher-forcing-3da6217fed1c).
 
 ### Dropout
 - [A Gentle Introduction to Dropout for Regularizing Deep Neural Networks](https://machinelearningmastery.com/dropout-for-regularizing-deep-neural-networks/) by Jason Brownlee.
