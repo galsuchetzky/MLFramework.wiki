@@ -10,3 +10,6 @@ Additional to the framework itself, I will leave here some good tutorials that h
 
 ### Dropout
 - https://machinelearningmastery.com/dropout-for-regularizing-deep-neural-networks/
+
+### Model Diagnosis
+- [How to use Learning Curves to Diagnose Machine Learning Model Performance](https://machinelearningmastery.com/learning-curves-for-diagnosing-machine-learning-model-performance/) by Jason Brownlee.
