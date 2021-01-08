@@ -7,3 +7,6 @@ Additional to the framework itself, I will leave here some good tutorials that h
 
 ### Teacher Forcing
 - https://towardsdatascience.com/what-is-teacher-forcing-3da6217fed1c
+
+### Dropout
+- https://machinelearningmastery.com/dropout-for-regularizing-deep-neural-networks/
