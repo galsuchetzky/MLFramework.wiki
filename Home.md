@@ -4,9 +4,12 @@ Additional to the framework itself, I will leave here some good tutorials that h
 ### Not read yet, read and classify
 - [How to Avoid Overfitting in Deep Learning Neural Networks](https://machinelearningmastery.com/introduction-to-regularization-to-reduce-overfitting-and-improve-generalization-error/) by Jason Brownlee.
 
-### seq2seq and attantion
+### seq2seq and Attantion
 - [Sequence to Sequence (seq2seq) and Attention](https://lena-voita.github.io/nlp_course/seq2seq_and_attention.html) by Lena Voita.
 - [Visualizing A Neural Machine Translation Model (Mechanics of Seq2seq Models With Attention)](https://jalammar.github.io/visualizing-neural-machine-translation-mechanics-of-seq2seq-models-with-attention/) by Jay Alammar.
+
+### Copy Mechanism
+- [Incorporating a copy mechanism into sequence-to-sequence models](https://medium.com/@epwalsh10/incorporating-a-copy-mechanism-into-sequence-to-sequence-models-40917280b89d) by Evan Pete Walsh.
 
 ### Teacher Forcing
 - [What is Teacher Forcing?](https://towardsdatascience.com/what-is-teacher-forcing-3da6217fed1c)
